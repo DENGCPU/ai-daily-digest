@@ -1,0 +1,491 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T06:37:36.431Z",
+  "items": [
+    {
+      "id": "hn-50676723",
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "author": "DeepLogin",
+      "platform": "hackernews",
+      "publishedAt": "2026-11-28T11:51:27.000Z",
+      "rawContent": "Audible removes download option for purchased audiobooks",
+      "engagement": {
+        "score": 1271,
+        "comments": 476
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 1,
+      "finalScore": 7.5
+    },
+    {
+      "id": "github-NousResearch/hermes-agent",
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "author": "NousResearch",
+      "platform": "github",
+      "publishedAt": "2025-07-22T22:22:28Z",
+      "rawContent": "The agent that grows with you",
+      "engagement": {
+        "likes": 266833,
+        "score": 60612
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 1,
+      "finalScore": 7.5
+    },
+    {
+      "id": "devto-5137547",
+      "title": "What If Every AI Model Was a Pokémon? I Built It.",
+      "url": "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl",
+      "author": "Mohamed Ismail",
+      "platform": "devto",
+      "publishedAt": "2026-11-28T10:30:51Z",
+      "rawContent": "Every week, there's a new AI model.  GPT, Claude, Gemini, DeepSeek... and then comes Pro, Flash,...",
+      "engagement": {
+        "likes": 29,
+        "comments": 9
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 1,
+      "finalScore": 7.5
+    },
+    {
+      "id": "hn-50676672",
+      "title": "Farewell",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "author": "nolist_policy",
+      "platform": "hackernews",
+      "publishedAt": "2026-11-28T11:42:26.000Z",
+      "rawContent": "Farewell",
+      "engagement": {
+        "score": 1100,
+        "comments": 425
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.8888888888888888,
+      "finalScore": 7.222222222222222
+    },
+    {
+      "id": "github-Significant-Gravitas/AutoGPT",
+      "title": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "author": "Significant-Gravitas",
+      "platform": "github",
+      "publishedAt": "2023-03-16T09:21:07Z",
+      "rawContent": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
+      "engagement": {
+        "likes": 188214,
+        "score": 45819
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.8888888888888888,
+      "finalScore": 7.222222222222222
+    },
+    {
+      "id": "devto-5140206",
+      "title": "Your MCP tool is an API for an unreliable caller",
+      "url": "https://dev.to/shubham399/your-mcp-tool-is-an-api-for-an-unreliable-caller-i54",
+      "author": "Shubham",
+      "platform": "devto",
+      "publishedAt": "2026-11-28T16:47:07Z",
+      "rawContent": "Five named tools with typed inputs and stable error codes beat one ledger_admin tool hiding twelve actions.",
+      "engagement": {
+        "likes": 5,
+        "comments": 11
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.8888888888888888,
+      "finalScore": 7.222222222222222
+    },
+    {
+      "id": "hn-50676390",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "author": "abedelez",
+      "platform": "hackernews",
+      "publishedAt": "2026-11-28T10:37:40.000Z",
+      "rawContent": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "engagement": {
+        "score": 956,
+        "comments": 374
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.7777777777777778,
+      "finalScore": 6.944444444444445
+    },
+    {
+      "id": "github-ZhuLinsen/daily_stock_analysis",
+      "title": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "author": "ZhuLinsen",
+      "platform": "github",
+      "publishedAt": "2026-01-10T06:43:20Z",
+      "rawContent": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "engagement": {
+        "likes": 75226,
+        "score": 58983
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.7777777777777778,
+      "finalScore": 6.944444444444445
+    },
+    {
+      "id": "hn-50681616",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "author": "eiiot",
+      "platform": "hackernews",
+      "publishedAt": "2026-11-28T20:19:37.000Z",
+      "rawContent": "Hey all!<p>For the past few weeks, I&#x27;ve been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home.<p>I welcome feedback, and hope you have fun exploring!!",
+      "engagement": {
+        "score": 410,
+        "comments": 121
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.6666666666666666,
+      "finalScore": 6.666666666666666
+    },
+    {
+      "id": "github-f/prompts.chat",
+      "title": "f/prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "author": "f",
+      "platform": "github",
+      "publishedAt": "2022-12-05T13:54:13Z",
+      "rawContent": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "engagement": {
+        "likes": 178810,
+        "score": 22776
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.6666666666666666,
+      "finalScore": 6.666666666666666
+    },
+    {
+      "id": "devto-5140828",
+      "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
+      "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
+      "author": "Earl Grey",
+      "platform": "devto",
+      "publishedAt": "2026-11-28T19:08:58Z",
+      "rawContent": "Math says always. Code says until it doesn't.   TL;DR: I read a WIRED story about using math to prove...",
+      "engagement": {
+        "likes": 22,
+        "comments": 4
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.6666666666666666,
+      "finalScore": 6.666666666666666
+    },
+    {
+      "id": "devto-5139924",
+      "title": "I gave Claude Code a poisoned setup guide. What stopped it, and what would not have",
+      "url": "https://dev.to/kozerkarol/i-gave-claude-code-a-poisoned-setup-guide-what-stopped-it-and-what-would-not-have-pea",
+      "author": "karolk",
+      "platform": "devto",
+      "publishedAt": "2026-11-28T15:43:54Z",
+      "rawContent": "On 26 November The Hacker News posted about research from AIR: AI coding agents can pick up malicious...",
+      "engagement": {
+        "likes": 7,
+        "comments": 9
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.6666666666666666,
+      "finalScore": 6.666666666666666
+    },
+    {
+      "id": "hn-50682659",
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "author": "p2detar",
+      "platform": "hackernews",
+      "publishedAt": "2026-11-28T22:12:15.000Z",
+      "rawContent": "PocketBase has moved off GitHub",
+      "engagement": {
+        "score": 279,
+        "comments": 120
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.5555555555555556,
+      "finalScore": 6.388888888888888
+    },
+    {
+      "id": "github-ollama/ollama",
+      "title": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "author": "ollama",
+      "platform": "github",
+      "publishedAt": "2023-06-26T19:39:32Z",
+      "rawContent": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "engagement": {
+        "likes": 188438,
+        "score": 19269
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.5555555555555556,
+      "finalScore": 6.388888888888888
+    },
+    {
+      "id": "devto-5137379",
+      "title": "I measured the context cost of 13,658 live MCP servers — most are cheap, a few eat your whole window",
+      "url": "https://dev.to/serverdex/i-measured-the-context-cost-of-13658-live-mcp-servers-most-are-cheap-a-few-eat-your-whole-window-3kp0",
+      "author": "Andrei",
+      "platform": "devto",
+      "publishedAt": "2026-11-28T07:09:59Z",
+      "rawContent": "Every MCP server you connect to spends tokens before you ask it anything. The instant your client...",
+      "engagement": {
+        "likes": 5,
+        "comments": 7
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.5555555555555556,
+      "finalScore": 6.388888888888888
+    },
+    {
+      "id": "hn-50676752",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "author": "homarp",
+      "platform": "hackernews",
+      "publishedAt": "2026-11-28T11:57:04.000Z",
+      "rawContent": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "engagement": {
+        "score": 299,
+        "comments": 92
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.4444444444444444,
+      "finalScore": 6.111111111111112
+    },
+    {
+      "id": "github-langgenius/dify",
+      "title": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "author": "langgenius",
+      "platform": "github",
+      "publishedAt": "2023-04-12T07:40:24Z",
+      "rawContent": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "engagement": {
+        "likes": 162077,
+        "score": 25578
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.4444444444444444,
+      "finalScore": 6.111111111111112
+    },
+    {
+      "id": "devto-5139990",
+      "title": "Your Agent Said “Done.” The Contract Wasn’t Searchable Yet.",
+      "url": "https://dev.to/deavgprime/your-agent-said-done-the-contract-wasnt-searchable-yet-h2e",
+      "author": "deavgprime",
+      "platform": "devto",
+      "publishedAt": "2026-11-28T18:23:25Z",
+      "rawContent": "When upload success gets mistaken for readiness: delayed indexing, stale versions, and why an empty search cannot establish signature status.",
+      "engagement": {
+        "likes": 15,
+        "comments": 3
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.4444444444444444,
+      "finalScore": 6.111111111111112
+    },
+    {
+      "id": "hn-50677861",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "author": "RiccardoSottini",
+      "platform": "hackernews",
+      "publishedAt": "2026-11-28T14:09:39.000Z",
+      "rawContent": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "engagement": {
+        "score": 122,
+        "comments": 89
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.3333333333333333,
+      "finalScore": 5.833333333333334
+    },
+    {
+      "id": "github-harry0703/MoneyPrinterTurbo",
+      "title": "harry0703/MoneyPrinterTurbo",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "author": "harry0703",
+      "platform": "github",
+      "publishedAt": "2024-03-11T02:57:34Z",
+      "rawContent": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
+      "engagement": {
+        "likes": 146306,
+        "score": 23596
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.3333333333333333,
+      "finalScore": 5.833333333333334
+    }
+  ],
+  "stats": {
+    "totalCollected": 160,
+    "totalScored": 50,
+    "totalPublished": 20
+  }
+}
