@@ -1,0 +1,491 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T00:33:55.036Z",
+  "items": [
+    {
+      "id": "hn-50747624",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "author": "cmrdporcupine",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-03T15:52:34.000Z",
+      "rawContent": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "engagement": {
+        "score": 388,
+        "comments": 140
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 1,
+      "finalScore": 7.5
+    },
+    {
+      "id": "github-NousResearch/hermes-agent",
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "author": "NousResearch",
+      "platform": "github",
+      "publishedAt": "2025-07-22T22:22:28Z",
+      "rawContent": "The agent that grows with you",
+      "engagement": {
+        "likes": 268090,
+        "score": 61070
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 1,
+      "finalScore": 7.5
+    },
+    {
+      "id": "devto-5171678",
+      "title": "We're Building Cometflow IDE — But We Want Developers to Help Shape It.",
+      "url": "https://dev.to/necoz/were-building-cometflow-ide-but-we-want-developers-to-help-shape-it-4m0j",
+      "author": "Pratyush Ranjan Roul",
+      "platform": "devto",
+      "publishedAt": "2026-12-03T02:06:50Z",
+      "rawContent": "We're working on Cometflow IDE, an AI-powered development environment designed to give developers...",
+      "engagement": {
+        "likes": 29,
+        "comments": 8
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 1,
+      "finalScore": 7.5
+    },
+    {
+      "id": "hn-50748433",
+      "title": "Laravel for COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "author": "choult",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-03T16:37:44.000Z",
+      "rawContent": "Laravel for COBOL",
+      "engagement": {
+        "score": 360,
+        "comments": 117
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.8888888888888888,
+      "finalScore": 7.222222222222222
+    },
+    {
+      "id": "github-Significant-Gravitas/AutoGPT",
+      "title": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "author": "Significant-Gravitas",
+      "platform": "github",
+      "publishedAt": "2023-03-16T09:21:07Z",
+      "rawContent": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "engagement": {
+        "likes": 188272,
+        "score": 45807
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.8888888888888888,
+      "finalScore": 7.222222222222222
+    },
+    {
+      "id": "devto-5170921",
+      "title": "Pip the Robot Who Forgot Everything: A Storybook Guide to AI Agent Memory",
+      "url": "https://dev.to/amananandrai/pip-the-robot-who-forgot-everything-a-storybook-guide-to-ai-agent-memory-10cp",
+      "author": "amananandrai",
+      "platform": "devto",
+      "publishedAt": "2026-12-03T00:16:26Z",
+      "rawContent": "Once upon a time, a little robot forgot everything   Once upon a time, in a cozy village...",
+      "engagement": {
+        "likes": 26,
+        "comments": 8
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.8888888888888888,
+      "finalScore": 7.222222222222222
+    },
+    {
+      "id": "hn-50740535",
+      "title": "Agent harnesses need their eBPF",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "author": "ronyw7",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-03T03:55:54.000Z",
+      "rawContent": "Agent harnesses need their eBPF",
+      "engagement": {
+        "score": 282,
+        "comments": 82
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.7777777777777778,
+      "finalScore": 6.944444444444445
+    },
+    {
+      "id": "github-huggingface/transformers",
+      "title": "huggingface/transformers",
+      "url": "https://github.com/huggingface/transformers",
+      "author": "huggingface",
+      "platform": "github",
+      "publishedAt": "2018-10-29T13:56:00Z",
+      "rawContent": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
+      "engagement": {
+        "likes": 169589,
+        "score": 35383
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.7777777777777778,
+      "finalScore": 6.944444444444445
+    },
+    {
+      "id": "devto-5096671",
+      "title": "Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation",
+      "url": "https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai",
+      "author": "Raju Dandigam",
+      "platform": "devto",
+      "publishedAt": "2026-12-03T14:53:00Z",
+      "rawContent": "A description such as “Prepare event” leaves several interpretations open. Does the tool read the...",
+      "engagement": {
+        "likes": 17,
+        "comments": 10
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.7777777777777778,
+      "finalScore": 6.944444444444445
+    },
+    {
+      "id": "hn-50742379",
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "author": "nonadhocproblem",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-03T08:07:51.000Z",
+      "rawContent": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "engagement": {
+        "score": 255,
+        "comments": 83
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.6666666666666666,
+      "finalScore": 6.666666666666666
+    },
+    {
+      "id": "github-ollama/ollama",
+      "title": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "author": "ollama",
+      "platform": "github",
+      "publishedAt": "2023-06-26T19:39:32Z",
+      "rawContent": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "engagement": {
+        "likes": 189021,
+        "score": 19373
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.6666666666666666,
+      "finalScore": 6.666666666666666
+    },
+    {
+      "id": "devto-5171506",
+      "title": "🛠️🐈 Catbot's Job Hunting Tool",
+      "url": "https://dev.to/annavi11arrea1/catbots-job-hunting-tool-1bp1",
+      "author": "Anna Villarreal",
+      "platform": "devto",
+      "publishedAt": "2026-12-03T01:28:37Z",
+      "rawContent": "Here we go again. I need to get applying to jobs, but I am so busy, and paired with the poor job...",
+      "engagement": {
+        "likes": 25,
+        "comments": 5
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.6666666666666666,
+      "finalScore": 6.666666666666666
+    },
+    {
+      "id": "hn-50744619",
+      "title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
+      "url": "https://github.com/hyscaler/HyScribe",
+      "author": "Sid_Lmao",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-03T12:28:00.000Z",
+      "rawContent": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
+      "engagement": {
+        "score": 88,
+        "comments": 74
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.5555555555555556,
+      "finalScore": 6.388888888888888
+    },
+    {
+      "id": "github-open-webui/open-webui",
+      "title": "open-webui/open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "author": "open-webui",
+      "platform": "github",
+      "publishedAt": "2023-10-06T22:08:27Z",
+      "rawContent": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "engagement": {
+        "likes": 160169,
+        "score": 23237
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.5555555555555556,
+      "finalScore": 6.388888888888888
+    },
+    {
+      "id": "hn-50746009",
+      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "url": "https://github.com/giovantenne/nixorium",
+      "author": "zener79",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-03T14:15:12.000Z",
+      "rawContent": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "engagement": {
+        "score": 121,
+        "comments": 43
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.4444444444444444,
+      "finalScore": 6.111111111111112
+    },
+    {
+      "id": "github-paperclipai/paperclip",
+      "title": "paperclipai/paperclip",
+      "url": "https://github.com/paperclipai/paperclip",
+      "author": "paperclipai",
+      "platform": "github",
+      "publishedAt": "2026-03-02T15:01:51Z",
+      "rawContent": "The open-source app everyone uses to manage agents at work",
+      "engagement": {
+        "likes": 119231,
+        "score": 19868
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.4444444444444444,
+      "finalScore": 6.111111111111112
+    },
+    {
+      "id": "devto-5176728",
+      "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
+      "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85",
+      "author": "Patrick Kelly",
+      "platform": "devto",
+      "publishedAt": "2026-12-03T15:40:37Z",
+      "rawContent": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and...",
+      "engagement": {
+        "likes": 24,
+        "comments": 1
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.4444444444444444,
+      "finalScore": 6.111111111111112
+    },
+    {
+      "id": "devto-5172379",
+      "title": "Blunt Instrument, On Purpose: CodeNewbie's Podcast Has Me Thinking!",
+      "url": "https://dev.to/earlgreyhot1701d/blunt-instrument-on-purpose-codenewbies-podcast-has-me-thinking-1p1d",
+      "author": "Earl Grey",
+      "platform": "devto",
+      "publishedAt": "2026-12-03T04:20:58Z",
+      "rawContent": "TL;DR: The CodeNewbie Podcast is back, and its season opener got me thinking about how differently...",
+      "engagement": {
+        "likes": 21,
+        "comments": 2
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.4444444444444444,
+      "finalScore": 6.111111111111112
+    },
+    {
+      "id": "hn-50747759",
+      "title": "Mamdani: You can't just park anywhere you want because you want a slice",
+      "url": "https://nyc.streetsblog.org/2026/12/02/wednesdays-headlines-you-cannot-double-park-to-get-pizza-edition",
+      "author": "firasd",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-03T15:59:52.000Z",
+      "rawContent": "Mamdani: You can't just park anywhere you want because you want a slice",
+      "engagement": {
+        "score": 50,
+        "comments": 33
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.3333333333333333,
+      "finalScore": 5.833333333333334
+    },
+    {
+      "id": "github-earendil-works/pi",
+      "title": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "author": "earendil-works",
+      "platform": "github",
+      "publishedAt": "2025-08-09T14:03:50Z",
+      "rawContent": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "engagement": {
+        "likes": 125478,
+        "score": 16249
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.3333333333333333,
+      "finalScore": 5.833333333333334
+    }
+  ],
+  "stats": {
+    "totalCollected": 152,
+    "totalScored": 50,
+    "totalPublished": 20
+  }
+}
