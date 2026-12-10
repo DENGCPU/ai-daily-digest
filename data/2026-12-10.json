@@ -1,0 +1,491 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T13:52:32.597Z",
+  "items": [
+    {
+      "id": "hn-50822944",
+      "title": "Why are we taking AI executives seriously?",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "author": "blackcatsec",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-09T14:23:33.000Z",
+      "rawContent": "Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regarding listening to corporate executives?\nWhen in the history of capitalism in the United States has any capital owner gone all over the media and begged the government to regulate them? Do you actually",
+      "engagement": {
+        "score": 815,
+        "comments": 750
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 1,
+      "finalScore": 7.5
+    },
+    {
+      "id": "github-affaan-m/ECC",
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "author": "affaan-m",
+      "platform": "github",
+      "publishedAt": "2026-01-18T00:51:51Z",
+      "rawContent": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "engagement": {
+        "likes": 320629,
+        "score": 46964
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 1,
+      "finalScore": 7.5
+    },
+    {
+      "id": "devto-5230058",
+      "title": "The 36 Stratagems: Beyond the Final Page",
+      "url": "https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0",
+      "author": "xulingfeng",
+      "platform": "devto",
+      "publishedAt": "2026-12-10T09:36:13Z",
+      "rawContent": "The 36 Stratagems: Beyond the Final Page   An invitation from The Third Cup to readers who...",
+      "engagement": {
+        "likes": 78,
+        "comments": 28
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 1,
+      "finalScore": 7.5
+    },
+    {
+      "id": "hn-50837118",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "author": "hyperknot",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-10T12:11:35.000Z",
+      "rawContent": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "engagement": {
+        "score": 740,
+        "comments": 109
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.8888888888888888,
+      "finalScore": 7.222222222222222
+    },
+    {
+      "id": "github-NousResearch/hermes-agent",
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "author": "NousResearch",
+      "platform": "github",
+      "publishedAt": "2025-07-22T22:22:28Z",
+      "rawContent": "The agent that grows with you",
+      "engagement": {
+        "likes": 269933,
+        "score": 61636
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.8888888888888888,
+      "finalScore": 7.222222222222222
+    },
+    {
+      "id": "devto-5207716",
+      "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
+      "url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
+      "author": "Daniel Balcarek",
+      "platform": "devto",
+      "publishedAt": "2026-12-10T08:02:14Z",
+      "rawContent": "Recently, I've seen a few posts about unit testing in the AI age, and I've also spoken with several...",
+      "engagement": {
+        "likes": 48,
+        "comments": 28
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.8888888888888888,
+      "finalScore": 7.222222222222222
+    },
+    {
+      "id": "hn-50826435",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "author": "giuliomagnifico",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-09T18:24:12.000Z",
+      "rawContent": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "engagement": {
+        "score": 431,
+        "comments": 146
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.7777777777777778,
+      "finalScore": 6.944444444444445
+    },
+    {
+      "id": "github-microsoft/generative-ai-for-beginners",
+      "title": "microsoft/generative-ai-for-beginners",
+      "url": "https://github.com/microsoft/generative-ai-for-beginners",
+      "author": "microsoft",
+      "platform": "github",
+      "publishedAt": "2023-06-19T16:28:59Z",
+      "rawContent": "21 Lessons, Get Started Building with Generative AI ",
+      "engagement": {
+        "likes": 125163,
+        "score": 67680
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.7777777777777778,
+      "finalScore": 6.944444444444445
+    },
+    {
+      "id": "devto-5227503",
+      "title": "Two visually identical strings, 3x the LLM token bill: the NFC vs NFD trap",
+      "url": "https://dev.to/kidkender/two-visually-identical-strings-3x-the-llm-token-bill-the-nfc-vs-nfd-trap-3444",
+      "author": "Duck",
+      "platform": "devto",
+      "publishedAt": "2026-12-10T03:07:03Z",
+      "rawContent": "Take the word résumé. Look at it on screen: six letters. On OpenAI's o200k tokenizer (GPT-4o and...",
+      "engagement": {
+        "likes": 7,
+        "comments": 17
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.7777777777777778,
+      "finalScore": 6.944444444444445
+    },
+    {
+      "id": "hn-50833569",
+      "title": "Run iOS 27 as an App on Android",
+      "url": "https://github.com/tiann/iDroid",
+      "author": "jeswin",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-10T04:39:10.000Z",
+      "rawContent": "Run iOS 27 as an App on Android",
+      "engagement": {
+        "score": 372,
+        "comments": 133
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.6666666666666666,
+      "finalScore": 6.666666666666666
+    },
+    {
+      "id": "github-Significant-Gravitas/AutoGPT",
+      "title": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "author": "Significant-Gravitas",
+      "platform": "github",
+      "publishedAt": "2023-03-16T09:21:07Z",
+      "rawContent": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "engagement": {
+        "likes": 188424,
+        "score": 45804
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.6666666666666666,
+      "finalScore": 6.666666666666666
+    },
+    {
+      "id": "devto-5178639",
+      "title": "Write Human Feedback to an MLflow Trace from TypeScript and Read It Back",
+      "url": "https://dev.to/gde/write-human-feedback-to-an-mlflow-trace-from-typescript-and-read-it-back-4696",
+      "author": "Raju Dandigam",
+      "platform": "devto",
+      "publishedAt": "2026-12-09T14:57:00Z",
+      "rawContent": "I installed the TypeScript SDK, opened the MLflow example, and checked the method I wanted to...",
+      "engagement": {
+        "likes": 24,
+        "comments": 6
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.6666666666666666,
+      "finalScore": 6.666666666666666
+    },
+    {
+      "id": "hn-50825328",
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "author": "geox",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-09T17:06:21.000Z",
+      "rawContent": "Anthropic tries to block Claude from being used to crack security systems",
+      "engagement": {
+        "score": 231,
+        "comments": 199
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.5555555555555556,
+      "finalScore": 6.388888888888888
+    },
+    {
+      "id": "github-huggingface/transformers",
+      "title": "huggingface/transformers",
+      "url": "https://github.com/huggingface/transformers",
+      "author": "huggingface",
+      "platform": "github",
+      "publishedAt": "2018-10-29T13:56:00Z",
+      "rawContent": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
+      "engagement": {
+        "likes": 169767,
+        "score": 35452
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.5555555555555556,
+      "finalScore": 6.388888888888888
+    },
+    {
+      "id": "devto-4991458",
+      "title": "Stop Giving Permissions. Start Giving Allowances.",
+      "url": "https://dev.to/debashish_ghosal/stop-giving-permissions-start-giving-allowances-6an",
+      "author": "Debashish Ghosal",
+      "platform": "devto",
+      "publishedAt": "2026-12-09T16:00:00Z",
+      "rawContent": "Stop Giving Permissions. Start Giving Allowances.   Permissions are yes or no, forever. An...",
+      "engagement": {
+        "likes": 15,
+        "comments": 5
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.5555555555555556,
+      "finalScore": 6.388888888888888
+    },
+    {
+      "id": "hn-50832741",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "author": "wondersky",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-10T02:39:35.000Z",
+      "rawContent": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "engagement": {
+        "score": 273,
+        "comments": 161
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.4444444444444444,
+      "finalScore": 6.111111111111112
+    },
+    {
+      "id": "github-firecrawl/firecrawl",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "author": "firecrawl",
+      "platform": "github",
+      "publishedAt": "2024-04-15T21:02:29Z",
+      "rawContent": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "engagement": {
+        "likes": 218860,
+        "score": 11542
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.4444444444444444,
+      "finalScore": 6.111111111111112
+    },
+    {
+      "id": "devto-5225406",
+      "title": "Not every decision needs the LLM: an agent design with a gate and a small decider model that brought irreversible errors to zero",
+      "url": "https://dev.to/aws-builders/not-every-decision-needs-the-llm-an-agent-design-with-a-gate-and-a-small-decider-model-that-3j62",
+      "author": "Kento IKEDA",
+      "platform": "devto",
+      "publishedAt": "2026-12-09T18:38:59Z",
+      "rawContent": "When you let an AI agent make decisions, you can hand every one of them to a large LLM. But every...",
+      "engagement": {
+        "likes": 14,
+        "comments": 5
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.4444444444444444,
+      "finalScore": 6.111111111111112
+    },
+    {
+      "id": "hn-50827147",
+      "title": "GPUI Has Its Own Repository",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "author": "vquemener",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-09T19:05:35.000Z",
+      "rawContent": "GPUI Has Its Own Repository",
+      "engagement": {
+        "score": 268,
+        "comments": 88
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.3333333333333333,
+      "finalScore": 5.833333333333334
+    },
+    {
+      "id": "github-ollama/ollama",
+      "title": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "author": "ollama",
+      "platform": "github",
+      "publishedAt": "2023-06-26T19:39:32Z",
+      "rawContent": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "engagement": {
+        "likes": 189828,
+        "score": 19508
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.3333333333333333,
+      "finalScore": 5.833333333333334
+    }
+  ],
+  "stats": {
+    "totalCollected": 166,
+    "totalScored": 50,
+    "totalPublished": 20
+  }
+}
