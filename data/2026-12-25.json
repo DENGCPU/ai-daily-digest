@@ -1,0 +1,491 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T05:18:26.921Z",
+  "items": [
+    {
+      "id": "hn-51039008",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "author": "trollied",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-24T15:42:51.000Z",
+      "rawContent": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "engagement": {
+        "score": 460,
+        "comments": 213
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 1,
+      "finalScore": 7.5
+    },
+    {
+      "id": "github-NousResearch/hermes-agent",
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "author": "NousResearch",
+      "platform": "github",
+      "publishedAt": "2025-07-22T22:22:28Z",
+      "rawContent": "The agent that grows with you",
+      "engagement": {
+        "likes": 276028,
+        "score": 63311
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 1,
+      "finalScore": 7.5
+    },
+    {
+      "id": "devto-5356216",
+      "title": "My account got suspended, because of my own tool 😢",
+      "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
+      "author": "EffessDev",
+      "platform": "devto",
+      "publishedAt": "2026-12-24T15:38:57Z",
+      "rawContent": "I wasn't serious yesterday. But it happened again today.  I had built a small VS Code extension...",
+      "engagement": {
+        "likes": 62,
+        "comments": 66
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 1,
+      "finalScore": 7.5
+    },
+    {
+      "id": "github-Significant-Gravitas/AutoGPT",
+      "title": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "author": "Significant-Gravitas",
+      "platform": "github",
+      "publishedAt": "2023-03-16T09:21:07Z",
+      "rawContent": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "engagement": {
+        "likes": 188716,
+        "score": 45758
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.8888888888888888,
+      "finalScore": 7.222222222222222
+    },
+    {
+      "id": "devto-5355546",
+      "title": "Your types are the graph: auditable Python agents without a mutable state dict",
+      "url": "https://dev.to/bzdvdn/your-types-are-the-graph-auditable-python-agents-without-a-mutable-state-dict-2490",
+      "author": "Bogdan",
+      "platform": "devto",
+      "publishedAt": "2026-12-24T06:48:02Z",
+      "rawContent": "Agent frameworks ask you to draw a graph. Reactifact derives the path from typed artifacts and leaves a provenance and replay receipt for every run.",
+      "engagement": {
+        "likes": 8,
+        "comments": 52
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.8888888888888888,
+      "finalScore": 7.222222222222222
+    },
+    {
+      "id": "hn-51042083",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "author": "zacalot",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-24T20:02:13.000Z",
+      "rawContent": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "engagement": {
+        "score": 472,
+        "comments": 204
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.875,
+      "finalScore": 7.1875
+    },
+    {
+      "id": "github-huggingface/transformers",
+      "title": "huggingface/transformers",
+      "url": "https://github.com/huggingface/transformers",
+      "author": "huggingface",
+      "platform": "github",
+      "publishedAt": "2018-10-29T13:56:00Z",
+      "rawContent": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
+      "engagement": {
+        "likes": 170257,
+        "score": 35601
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.7777777777777778,
+      "finalScore": 6.944444444444445
+    },
+    {
+      "id": "devto-5357313",
+      "title": "My agent applied for two internships that didn't exist. Every step was green.",
+      "url": "https://dev.to/ronaksarda/my-agent-applied-for-two-internships-that-didnt-exist-every-step-was-green-2da7",
+      "author": "Ronak sarda",
+      "platform": "devto",
+      "publishedAt": "2026-12-24T10:22:34Z",
+      "rawContent": "This is a submission for the Sentry Agent Tracing Challenge   \"One may smile, and smile, and be a...",
+      "engagement": {
+        "likes": 9,
+        "comments": 16
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.7777777777777778,
+      "finalScore": 6.944444444444445
+    },
+    {
+      "id": "hn-51039208",
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "author": "tabs_and_coffee",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-24T15:58:39.000Z",
+      "rawContent": "Forgive my Grug-brained question here but I&#x27;ve been stuck on this the last few days so I&#x27;m hoping someone will talk me out of making a foolish spending decision.<p>The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the hardware by paying the purchase price + sales tax - lease payments. So effectively it&#x27;s 36 month 0% financing.<p>Recently there&#x27;s been a trend of companies (eg. Mount Thor) setting ",
+      "engagement": {
+        "score": 123,
+        "comments": 123
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.75,
+      "finalScore": 6.875
+    },
+    {
+      "id": "github-firecrawl/firecrawl",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "author": "firecrawl",
+      "platform": "github",
+      "publishedAt": "2024-04-15T21:02:29Z",
+      "rawContent": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "engagement": {
+        "likes": 223795,
+        "score": 11670
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.6666666666666666,
+      "finalScore": 6.666666666666666
+    },
+    {
+      "id": "devto-5360209",
+      "title": "AI Dev: Specs Don't Work",
+      "url": "https://dev.to/maximsaplin/ai-dev-specs-dont-work-4n5d",
+      "author": "Maxim Saplin",
+      "platform": "devto",
+      "publishedAt": "2026-12-24T16:12:22Z",
+      "rawContent": "TL;DR — My agents inhabit a fairly structured development process. I mostly interact with its...",
+      "engagement": {
+        "likes": 19,
+        "comments": 12
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.6666666666666666,
+      "finalScore": 6.666666666666666
+    },
+    {
+      "id": "hn-51043687",
+      "title": "Ombrine – a web browser written from scratch in Go",
+      "url": "https://github.com/ombrine/ombrine",
+      "author": "cde",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-24T22:37:23.000Z",
+      "rawContent": "Ombrine – a web browser written from scratch in Go",
+      "engagement": {
+        "score": 69,
+        "comments": 53
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.625,
+      "finalScore": 6.5625
+    },
+    {
+      "id": "github-ollama/ollama",
+      "title": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "author": "ollama",
+      "platform": "github",
+      "publishedAt": "2023-06-26T19:39:32Z",
+      "rawContent": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "engagement": {
+        "likes": 191320,
+        "score": 19872
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.5555555555555556,
+      "finalScore": 6.388888888888888
+    },
+    {
+      "id": "devto-5358238",
+      "title": "How to Turn Your PDFs and SDK Docs into Reusable Google Antigravity SKILL.md Files with NotebookLM",
+      "url": "https://dev.to/gde/how-to-turn-your-pdfs-and-sdk-docs-into-reusable-google-antigravity-skillmd-files-with-notebooklm-4caa",
+      "author": "Robina Mirbahar",
+      "platform": "devto",
+      "publishedAt": "2026-12-24T11:50:49Z",
+      "rawContent": "Most developers treat AI coding agents like stateless chat windows. Every Monday morning, they paste...",
+      "engagement": {
+        "likes": 18,
+        "comments": 12
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.5555555555555556,
+      "finalScore": 6.388888888888888
+    },
+    {
+      "id": "hn-51037202",
+      "title": "Show HN: BUSE – Block Devices in Userspace",
+      "url": "https://github.com/guilt/buse",
+      "author": "vkaku",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-24T13:12:45.000Z",
+      "rawContent": "Show HN: BUSE – Block Devices in Userspace",
+      "engagement": {
+        "score": 76,
+        "comments": 36
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.5,
+      "finalScore": 6.25
+    },
+    {
+      "id": "github-langgenius/dify",
+      "title": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "author": "langgenius",
+      "platform": "github",
+      "publishedAt": "2023-04-12T07:40:24Z",
+      "rawContent": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "engagement": {
+        "likes": 163687,
+        "score": 25971
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.4444444444444444,
+      "finalScore": 6.111111111111112
+    },
+    {
+      "id": "devto-4995663",
+      "title": "The Model Worked. The Shell Pretending to Be a Human Didn't.",
+      "url": "https://dev.to/debashish_ghosal/the-model-worked-the-shell-pretending-to-be-a-human-didnt-1c4g",
+      "author": "Debashish Ghosal",
+      "platform": "devto",
+      "publishedAt": "2026-12-24T16:00:00Z",
+      "rawContent": "The Model Worked. The Shell Pretending to Be a Human Didn't.   From the agentinbox v0.1.0...",
+      "engagement": {
+        "likes": 25,
+        "comments": 6
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.4444444444444444,
+      "finalScore": 6.111111111111112
+    },
+    {
+      "id": "hn-51041036",
+      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+      "url": "https://github.com/margelo/nitro-ui",
+      "author": "ksec",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-24T18:29:22.000Z",
+      "rawContent": "NitroUI builds native iOS and Android apps with React and TypeScript",
+      "engagement": {
+        "score": 55,
+        "comments": 37
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.375,
+      "finalScore": 5.9375
+    },
+    {
+      "id": "github-open-webui/open-webui",
+      "title": "open-webui/open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "author": "open-webui",
+      "platform": "github",
+      "publishedAt": "2023-10-06T22:08:27Z",
+      "rawContent": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "engagement": {
+        "likes": 162002,
+        "score": 23468
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.3333333333333333,
+      "finalScore": 5.833333333333334
+    },
+    {
+      "id": "devto-5356065",
+      "title": "I'm Exhausted.",
+      "url": "https://dev.to/eayurt/im-exhausted-1gj6",
+      "author": "Ender Ahmet Yurt",
+      "platform": "devto",
+      "publishedAt": "2026-12-24T07:45:56Z",
+      "rawContent": "My head has been a bit foggy and busy this week. I haven't been able to focus enough to write. So I want to just write whatever comes to mind.",
+      "engagement": {
+        "likes": 14,
+        "comments": 8
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.3333333333333333,
+      "finalScore": 5.833333333333334
+    }
+  ],
+  "stats": {
+    "totalCollected": 161,
+    "totalScored": 49,
+    "totalPublished": 20
+  }
+}
