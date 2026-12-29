@@ -1,0 +1,491 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T06:35:30.724Z",
+  "items": [
+    {
+      "id": "hn-51083345",
+      "title": "I'm Exhausted",
+      "url": "https://news.ycombinator.com/item?id=51083345",
+      "author": "eayurt",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-28T07:38:47.000Z",
+      "rawContent": "I&#x27;ll most likely end this post by blaming everything on AI, but I know very well that isn&#x27;t the case. Yes, a huge change is happening. I&#x27;ve been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary part is that this change is happening blindly. There are no rules, no order, nothing. Nobody knows who is doing what.<p>It&#x27;s not just software. Life is changing too. We now talk to AI about everything a",
+      "engagement": {
+        "score": 2035,
+        "comments": 850
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 1,
+      "finalScore": 7.5
+    },
+    {
+      "id": "github-affaan-m/ECC",
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "author": "affaan-m",
+      "platform": "github",
+      "publishedAt": "2026-01-18T00:51:51Z",
+      "rawContent": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "engagement": {
+        "likes": 331234,
+        "score": 48206
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 1,
+      "finalScore": 7.5
+    },
+    {
+      "id": "devto-5386115",
+      "title": "Trying to Get Hired While AI Writes the Code?",
+      "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7",
+      "author": "Lauren Lee👩🏼‍💻",
+      "platform": "devto",
+      "publishedAt": "2026-12-28T10:07:35Z",
+      "rawContent": "Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if...",
+      "engagement": {
+        "likes": 19,
+        "comments": 13
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 1,
+      "finalScore": 7.5
+    },
+    {
+      "id": "hn-51093837",
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "author": "hdjY28",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-28T20:36:07.000Z",
+      "rawContent": "Time to DeClaude",
+      "engagement": {
+        "score": 1531,
+        "comments": 335
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.8888888888888888,
+      "finalScore": 7.222222222222222
+    },
+    {
+      "id": "github-NousResearch/hermes-agent",
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "author": "NousResearch",
+      "platform": "github",
+      "publishedAt": "2025-07-22T22:22:28Z",
+      "rawContent": "The agent that grows with you",
+      "engagement": {
+        "likes": 277057,
+        "score": 63733
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.8888888888888888,
+      "finalScore": 7.222222222222222
+    },
+    {
+      "id": "devto-5392451",
+      "title": "Every gap in your spec is a decision your coding agent makes for you",
+      "url": "https://dev.to/simplymanas/every-gap-in-your-spec-is-a-decision-your-coding-agent-makes-for-you-59gp",
+      "author": "Manas Ranjan Dash",
+      "platform": "devto",
+      "publishedAt": "2026-12-28T08:20:18Z",
+      "rawContent": "Every gap in your spec is a decision. If you don't make it, your coding agent will, and it won't tell...",
+      "engagement": {
+        "likes": 5,
+        "comments": 12
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.8888888888888888,
+      "finalScore": 7.222222222222222
+    },
+    {
+      "id": "hn-51093851",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "author": "prototo3",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-28T20:36:56.000Z",
+      "rawContent": "Check if Claude Desktop's hidden device check ran on your computer",
+      "engagement": {
+        "score": 865,
+        "comments": 302
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.7777777777777778,
+      "finalScore": 6.944444444444445
+    },
+    {
+      "id": "github-Significant-Gravitas/AutoGPT",
+      "title": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "author": "Significant-Gravitas",
+      "platform": "github",
+      "publishedAt": "2023-03-16T09:21:07Z",
+      "rawContent": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "engagement": {
+        "likes": 188806,
+        "score": 45749
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.7777777777777778,
+      "finalScore": 6.944444444444445
+    },
+    {
+      "id": "devto-5400892",
+      "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
+      "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
+      "author": "Earl Grey",
+      "platform": "devto",
+      "publishedAt": "2026-12-29T04:30:25Z",
+      "rawContent": "A thank you to the people in my comments, and to DEV for creating this space. Also, one bot.   TL;DR:...",
+      "engagement": {
+        "likes": 28,
+        "comments": 4
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.7777777777777778,
+      "finalScore": 6.944444444444445
+    },
+    {
+      "id": "hn-51090336",
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "author": "_doctor_love",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-28T16:52:49.000Z",
+      "rawContent": "Claymation with Three.js",
+      "engagement": {
+        "score": 768,
+        "comments": 133
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.6666666666666666,
+      "finalScore": 6.666666666666666
+    },
+    {
+      "id": "github-huggingface/transformers",
+      "title": "huggingface/transformers",
+      "url": "https://github.com/huggingface/transformers",
+      "author": "huggingface",
+      "platform": "github",
+      "publishedAt": "2018-10-29T13:56:00Z",
+      "rawContent": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
+      "engagement": {
+        "likes": 170480,
+        "score": 35650
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.6666666666666666,
+      "finalScore": 6.666666666666666
+    },
+    {
+      "id": "devto-5372545",
+      "title": "I Built an AI Agent for Blender. Then the Phone Rang.",
+      "url": "https://dev.to/dansasser/i-built-an-ai-agent-for-blender-then-the-phone-rang-4hjh",
+      "author": "Daniel T Sasser II",
+      "platform": "devto",
+      "publishedAt": "2026-12-28T15:00:00Z",
+      "rawContent": "I’ve got a mechanic under a car, and I need him to answer the phone.  I can type that sentence a...",
+      "engagement": {
+        "likes": 21,
+        "comments": 6
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.6666666666666666,
+      "finalScore": 6.666666666666666
+    },
+    {
+      "id": "hn-51097445",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "author": "matthieu_bl",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-29T01:18:53.000Z",
+      "rawContent": "Removing a fraud prevention test from Claude",
+      "engagement": {
+        "score": 346,
+        "comments": 239
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.5555555555555556,
+      "finalScore": 6.388888888888888
+    },
+    {
+      "id": "github-ollama/ollama",
+      "title": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "author": "ollama",
+      "platform": "github",
+      "publishedAt": "2023-06-26T19:39:32Z",
+      "rawContent": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "engagement": {
+        "likes": 191778,
+        "score": 19977
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.5555555555555556,
+      "finalScore": 6.388888888888888
+    },
+    {
+      "id": "devto-5393200",
+      "title": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots",
+      "url": "https://dev.to/amananandrai/software-factories-explained-from-hitachi-in-1969-to-grok-bot-and-dots-22c8",
+      "author": "amananandrai",
+      "platform": "devto",
+      "publishedAt": "2026-12-28T09:43:40Z",
+      "rawContent": "A software factory is a system that turns a stream of requests into shipped software through...",
+      "engagement": {
+        "likes": 14,
+        "comments": 4
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.5555555555555556,
+      "finalScore": 6.388888888888888
+    },
+    {
+      "id": "hn-51092820",
+      "title": "Tell HN: I am still not convinced",
+      "url": "https://news.ycombinator.com/item?id=51092820",
+      "author": "Whazzzup",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-28T19:28:44.000Z",
+      "rawContent": "I still don&#x27;t think AI code output is that great. I don&#x27;t think that humans can reason about all the code LLMs output. And I don&#x27;t think that not knowing your codebase in any strong capacity is a sustainable solution for any business.<p>I think we are still at a point where a lot of businesses have a core of engineers that have been around before AI got better (I think the middle of this past year) who have the mental models to keep things going. I also think there are many angry ",
+      "engagement": {
+        "score": 275,
+        "comments": 231
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.4444444444444444,
+      "finalScore": 6.111111111111112
+    },
+    {
+      "id": "github-langgenius/dify",
+      "title": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "author": "langgenius",
+      "platform": "github",
+      "publishedAt": "2023-04-12T07:40:24Z",
+      "rawContent": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "engagement": {
+        "likes": 163898,
+        "score": 26036
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.4444444444444444,
+      "finalScore": 6.111111111111112
+    },
+    {
+      "id": "devto-5393345",
+      "title": "Pip and the Two Truths: What an AI Agent Should Do When Its Memories Disagree",
+      "url": "https://dev.to/amananandrai/pip-and-the-two-truths-what-an-ai-agent-should-do-when-its-memories-disagree-2c8g",
+      "author": "amananandrai",
+      "platform": "devto",
+      "publishedAt": "2026-12-29T02:15:00Z",
+      "rawContent": "This is a sequel to Pip the Robot Who Forgot Everything, a storybook guide to agent memory. You can...",
+      "engagement": {
+        "likes": 10,
+        "comments": 4
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.4444444444444444,
+      "finalScore": 6.111111111111112
+    },
+    {
+      "id": "hn-51093899",
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "author": "hdjY28",
+      "platform": "hackernews",
+      "publishedAt": "2026-12-28T20:39:57.000Z",
+      "rawContent": "Fraude – Anthropic Wall of Shame",
+      "engagement": {
+        "score": 479,
+        "comments": 93
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.3333333333333333,
+      "finalScore": 5.833333333333334
+    },
+    {
+      "id": "github-open-webui/open-webui",
+      "title": "open-webui/open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "author": "open-webui",
+      "platform": "github",
+      "publishedAt": "2023-10-06T22:08:27Z",
+      "rawContent": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "engagement": {
+        "likes": 162392,
+        "score": 23520
+      },
+      "scores": {
+        "relevance": 5,
+        "novelty": 5,
+        "actionability": 5
+      },
+      "summary": "评分失败，使用默认分数",
+      "summaryEn": "Scoring failed, using default scores",
+      "titleEn": "",
+      "category": "讨论",
+      "engagementPercentile": 0.3333333333333333,
+      "finalScore": 5.833333333333334
+    }
+  ],
+  "stats": {
+    "totalCollected": 176,
+    "totalScored": 50,
+    "totalPublished": 20
+  }
+}
